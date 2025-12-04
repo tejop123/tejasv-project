@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Green Haven</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1><a href="index.html" class="logo">Green Haven</a></h1>
+            <nav class="navigation">
+                <a href="landing.html" class="nav-link">Home</a>
+                <a href="index.html" class="nav-link">Products</a>
+                <a href="cart.html" class="nav-link active">Cart</a>
+                <div class="cart-icon-container">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h1 class="page-title">Your Shopping Cart</h1>
+        
+        <div class="cart-summary">
+            <div class="cart-stats">
+                <p class="total-items">Total Items: <span id="total-items">0</span></p>
+                <p class="total-cost">Total Cost: $<span id="total-cost">0.00</span></p>
+            </div>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically inserted here -->
+        </div>
+
+        <div class="empty-cart-message" id="empty-cart-message">
+            <p>Your cart is empty. Start shopping for beautiful plants!</p>
+            <a href="index.html" class="continue-shopping-btn">Continue Shopping</a>
+        </div>
+
+        <div class="cart-actions" id="cart-actions" style="display: none;">
+            <button class="checkout-btn" id="checkout-btn">Checkout</button>
+            <a href="index.html" class="continue-shopping-btn">Continue Shopping</a>
+        </div>
+    </main>
+
+    <script src="redux-store.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
